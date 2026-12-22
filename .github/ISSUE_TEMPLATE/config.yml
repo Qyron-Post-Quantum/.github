@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (private)
+    url: https://github.com/Qyron-Post-Quantum/.github/blob/main/SECURITY.md
+    about: Never report vulnerabilities in public issues.
+  - name: Documentation
+    url: https://github.com/Qyron-Post-Quantum/qyron-docs
+    about: Architecture, Treasury+, integration and security disclosures.

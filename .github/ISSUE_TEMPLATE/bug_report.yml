@@ -1,0 +1,18 @@
+name: Bug report
+description: Report a non-security bug in a QYRON repository.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Security issues must be reported privately (see SECURITY.md). Never paste private keys, seeds or backup passwords."
+  - type: input
+    id: version
+    attributes: { label: Commit or contract address }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: Expected vs. actual behaviour }
+    validations: { required: true }
+  - type: textarea
+    id: repro
+    attributes: { label: Steps to reproduce, render: shell }
